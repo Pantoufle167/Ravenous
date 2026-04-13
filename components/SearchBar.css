@@ -1,0 +1,16 @@
+input {
+	margin: 1%;
+	padding: 1%;
+}
+
+.button {
+	background-color: #c2a825;
+	color: white;
+	font-weight: bold;
+	border-radius: 5px;
+	font-size: 1rem;
+}
+
+.button:active {
+	box-shadow: 2px 2px 5px #fc894d;
+}

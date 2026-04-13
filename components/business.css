@@ -1,0 +1,33 @@
+h2 {
+	font-weight: bold;
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: 60% 1fr;
+	width: 250px;
+}
+
+.fullrow {
+	grid-column-end: span 2;
+}
+
+.left {
+	text-align: left;
+
+}
+
+.right {
+	text-align: right;
+}
+
+.highlight {
+	font-weight: bold;
+	color: #c2a825;
+}
+
+.mini {
+	width: 250px;
+	height: 300px;
+	object-fit: cover;
+}
